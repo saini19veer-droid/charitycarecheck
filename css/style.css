@@ -228,6 +228,7 @@ main{ display:block; }
 .ad-rail{ display:none; }
 @media (min-width: 1240px){
   .has-rail{ display:grid; grid-template-columns: 1fr 300px; gap: 48px; align-items:start; }
+  .has-rail > *{ min-width:0; } /* keeps wide tables from pushing the ad rail off-screen */
   .ad-rail{ display:block; }
 }
 
@@ -387,6 +388,7 @@ main{ display:block; }
 
 /* ---------- Page header (used on inner pages) ---------- */
 .page-header{ padding: 48px 0 32px; border-bottom: 1px solid var(--line); }
+.page-header.container{ padding-left: 24px; padding-right: 24px; } /* restore side gutters on phones */
 .page-header .eyebrow{ margin-bottom:.8em; }
 .page-header p{ color: var(--ink-soft); max-width: 60ch; font-size: 1.05rem; }
 .breadcrumb{ font-family: var(--font-mono); font-size:.74rem; color: var(--ink-soft); margin-bottom:1.2em; text-transform:uppercase; letter-spacing:.05em; }
@@ -399,6 +401,7 @@ main{ display:block; }
 .table-wrap{ overflow-x:auto; border:1px solid var(--line); border-radius: var(--radius-md); }
 .table-wrap .data-table{ margin:0; }
 .table-wrap th, .table-wrap td{ border-bottom:1px solid var(--line); white-space:nowrap; }
+.table-wrap--wrap th, .table-wrap--wrap td{ white-space:normal; vertical-align:top; }
 
 /* ---------- Prose content ---------- */
 .prose h2{ margin-top:1.6em; }
