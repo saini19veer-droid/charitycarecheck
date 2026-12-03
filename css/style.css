@@ -396,6 +396,8 @@ main{ display:block; }
 .page-header p{ color: var(--ink-soft); max-width: 60ch; font-size: 1.05rem; }
 .breadcrumb{ font-family: var(--font-mono); font-size:.74rem; color: var(--ink-soft); margin-bottom:1.2em; text-transform:uppercase; letter-spacing:.05em; }
 .breadcrumb a{ color: var(--ink-soft); }
+.page-header .byline{ font-family: var(--font-mono); font-size:.78rem; color: var(--ink-soft); margin:.2em 0 1.1em; letter-spacing:.02em; max-width:none; }
+.page-header .byline a{ color: var(--forest); text-decoration: underline; text-underline-offset:2px; }
 
 /* ---------- State guide table ---------- */
 .data-table{ width:100%; border-collapse: collapse; font-size:.92rem; }
