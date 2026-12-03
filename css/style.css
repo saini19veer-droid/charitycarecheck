@@ -360,6 +360,7 @@ main{ display:block; }
 .site-footer h5{ font-family: var(--font-mono); font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color: rgba(247,247,242,0.55); margin:0 0 .9em; }
 .site-footer ul{ list-style:none; margin:0; padding:0; display:grid; gap:.55em; }
 .site-footer ul a{ font-size:.9rem; }
+.site-footer p{ color: rgba(247,247,242,0.72); } /* tagline was dark-on-dark */
 .site-footer__legal{ border-top:1px solid rgba(247,247,242,0.15); padding: 1.4rem 0 2rem; font-size:.78rem; color: rgba(247,247,242,0.6); }
 .site-footer__legal p{ margin: 0 0 .8em; color: rgba(247,247,242,0.6); }
 @media (max-width: 880px){ .site-footer__grid{ grid-template-columns: 1fr 1fr; } }
