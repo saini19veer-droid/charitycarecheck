@@ -142,7 +142,6 @@ main{ display:block; }
 .site-header{
   position: sticky; top:0; z-index: 100;
   background: var(--paper); border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(6px);
 }
 .site-header.is-scrolled{ box-shadow: var(--shadow); }
 .nav{
@@ -228,6 +227,10 @@ main{ display:block; }
 .ad-slot--leaderboard{ width:100%; max-width:970px; min-height:90px; }
 .ad-slot--incontent{ width:100%; min-height:250px; margin: 2.5rem auto; max-width:728px; }
 .ad-slot--sidebar{ width:100%; min-height:600px; position: sticky; top: calc(var(--nav-h) + 24px); }
+/* On phones and tablets, don't reserve blank space for ad boxes that hold no ad yet */
+@media (max-width: 1100px){
+  .ad-slot--leaderboard:not(:has(ins)), .ad-slot--incontent:not(:has(ins)){ display:none; }
+}
 .ad-rail{ display:none; }
 @media (min-width: 1240px){
   .has-rail{ display:grid; grid-template-columns: 1fr 300px; gap: 48px; align-items:start; }
