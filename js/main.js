@@ -53,7 +53,7 @@
     // On mobile, tapping a dropdown label expands its panel instead of navigating away
     links.querySelectorAll('.nav__dropdown > a').forEach(function (label) {
       label.addEventListener('click', function (e) {
-        if (window.innerWidth > 880) return; // desktop uses hover
+        if (window.innerWidth > 1100) return; // desktop uses hover
         var parent = label.closest('.nav__dropdown');
         var alreadyOpen = parent.classList.contains('is-open');
         if (!alreadyOpen) {
@@ -66,7 +66,7 @@
     // Close mobile menu when a real navigation link is tapped
     links.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () {
-        if (window.innerWidth > 880) return;
+        if (window.innerWidth > 1100) return;
         if (a.parentElement.classList.contains('nav__dropdown')) return;
         links.classList.remove('is-open');
         toggle.setAttribute('aria-expanded', 'false');
@@ -75,7 +75,7 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 880) {
+      if (window.innerWidth > 1100) {
         links.classList.remove('is-open');
         document.body.style.overflow = '';
       }
