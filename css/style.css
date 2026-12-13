@@ -229,6 +229,8 @@ main{ display:block; }
 .ad-slot--sidebar{ width:100%; min-height:600px; position: sticky; top: calc(var(--nav-h) + 24px); }
 /* Don't show or reserve space for ad boxes that hold no ad yet (any screen width) */
 .ad-slot:not(:has(ins)){ display:none; }
+/* If an ad unit is added later but Google has no ad to show, collapse it instead of leaving a gap */
+ins.adsbygoogle[data-ad-status="unfilled"]{ display:none !important; }
 .ad-rail{ display:none; }
 @media (min-width: 1240px){
   .has-rail{ display:grid; grid-template-columns: 1fr 300px; gap: 48px; align-items:start; }
